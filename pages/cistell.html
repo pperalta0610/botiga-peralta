@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <title>BitForge - Cistell</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="top-bar">
+      <a href="../index.html" class="logo">Bit<span>Forge</span></a>
+      <a href="cistell.html" class="cart-link">Cistell (<span id="cart-count">3</span>)</a>
+    </div>
+    <nav>
+      <a href="iphones.html">iPhones</a>
+      <a href="contacte.html">Contacta'ns</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>El teu cistell (<span id="title-count">3</span> articles)</h2>
+    <div class="box-card">
+      
+      <div id="cart-list">
+        <div class="cart-row" data-price="1219">
+          <span>1x iPhone 16 Pro</span>
+          <div class="cart-actions">
+            <strong>1.219 €</strong>
+            <button type="button" class="btn-remove" onclick="treureProducte(this)">Eliminar</button>
+          </div>
+        </div>
+
+        <div class="cart-row" data-price="59">
+          <span>1x Funda MagSafe</span>
+          <div class="cart-actions">
+            <strong>59 €</strong>
+            <button type="button" class="btn-remove" onclick="treureProducte(this)">Eliminar</button>
+          </div>
+        </div>
+
+        <div class="cart-row" data-price="25">
+          <span>1x Carregador USB-C 20W</span>
+          <div class="cart-actions">
+            <strong>25 €</strong>
+            <button type="button" class="btn-remove" onclick="treureProducte(this)">Eliminar</button>
+          </div>
+        </div>
+      </div>
+
+      <p id="empty-msg" style="display: none; color: #64748b; padding: 15px 0;">
+        El teu cistell és buit.
+      </p>
+
+      <div class="cart-row" style="border: none; font-size: 1.15rem; margin-top: 10px;">
+        <strong>Total</strong>
+        <strong id="cart-total">1.303 €</strong>
+      </div>
+
+      <div style="margin-top: 20px; display: flex; gap: 10px;">
+        <a href="../index.html" class="btn-primary">Finalitzar compra</a>
+        <button type="button" class="btn-secondary" onclick="buidarTot()">Buidar cistell</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 BitForge · Pàgina de pràctiques
+  </footer>
+
+  <script>
+    function treureProducte(boto) {
+      const fila = boto.closest('.cart-row');
+      fila.remove();
+      actualitzarTotals();
+    }
+
+    function buidarTot() {
+      document.getElementById('cart-list').innerHTML = '';
+      actualitzarTotals();
+    }
+
+    function actualitzarTotals() {
+      const files = document.querySelectorAll('#cart-list .cart-row');
+      let total = 0;
+
+      files.forEach(fila => {
+        total += parseInt(fila.getAttribute('data-price'));
+      });
+
+      document.getElementById('cart-count').textContent = files.length;
+      document.getElementById('title-count').textContent = files.length;
+      document.getElementById('cart-total').textContent = total.toLocaleString('es-ES') + ' €';
+
+      if (files.length === 0) {
+        document.getElementById('empty-msg').style.display = 'block';
+      }
+    }
+  </script>
+
+</body>
+</html>

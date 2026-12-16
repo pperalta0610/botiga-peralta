@@ -1,0 +1,296 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f3f4f6;
+  color: #1f2937;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Capçalera */
+header {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  border-bottom: 1px solid #334155;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.logo span {
+  color: #f97316;
+}
+
+.cart-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.cart-link:hover {
+  background-color: #334155;
+}
+
+nav {
+  background-color: #334155;
+  padding: 10px 40px;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+nav a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Contingut principal */
+main {
+  flex: 1;
+  max-width: 960px;
+  width: 100%;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+/* Banner Hero */
+.hero {
+  background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  color: #ffffff;
+  padding: 45px 40px;
+  border-radius: 10px 10px 0 0;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #f97316;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  line-height: 1.2;
+  margin-bottom: 12px;
+  max-width: 400px;
+}
+
+.hero p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: #f97316;
+  color: #ffffff;
+  text-decoration: none;
+  border: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #ea580c;
+}
+
+.btn-secondary {
+  background-color: #64748b;
+  color: #ffffff;
+  border: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background-color: #475569;
+}
+
+/* Barra d'avantatges */
+.features {
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-around;
+  padding: 18px 20px;
+  border-radius: 0 0 10px 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 40px;
+}
+
+/* Categories i Productes */
+h2 {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+.grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.category-card {
+  background-color: #ffffff;
+  width: 150px;
+  padding: 25px 15px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  text-decoration: none;
+  color: #1f2937;
+  display: block;
+}
+
+.category-card:hover {
+  transform: translateY(-3px);
+}
+
+.cat-icon {
+  width: 50px;
+  height: 50px;
+  background-color: #1e293b;
+  color: #f97316;
+  font-weight: bold;
+  font-size: 0.85rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+}
+
+.category-card span {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.product-card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 280px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.product-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.specs {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+.price {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #f97316;
+  margin-bottom: 15px;
+}
+
+/* Caixa per formularis i cistell */
+.box-card {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  max-width: 520px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.cart-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.cart-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn-remove {
+  background-color: #ef4444;
+  color: #ffffff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-remove:hover {
+  background-color: #dc2626;
+}
+
+/* Peu de pàgina */
+footer {
+  background-color: #1e293b;
+  color: #94a3b8;
+  font-size: 0.8rem;
+  padding: 18px 40px;
+  margin-top: auto;
+}
